@@ -27,6 +27,8 @@ function setdotangle(angle){
     //top: cosine
 
     //for left
+
+    /*
     var leftangle=angle;
     if (leftangle>180){
         leftangle=360-leftangle
@@ -40,6 +42,12 @@ function setdotangle(angle){
         rightangle=540-rightangle
     }
     vinyldot.style.top=`${(rightangle-90)/0.9}px`;
+*/
+    const rad=(angle*Math.PI)/180
+    vinyldot.style.left=`${100-100*Math.cos(rad)}px`
+    vinyldot.style.top=`${100-100*Math.sin(rad)}px`
+
+
 
 
 }
