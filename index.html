@@ -9,7 +9,11 @@
 <body>
 
     <input type="file" id="song_input" accept="audio/*" >
-    <audio id="player" controls></audio>
+    <audio id="player"></audio>
+    <div class="audiocontrols">
+        <button id="playpause">Play</button>
+        <input type="range" id="seeker" value="0" min="0" max="100" step="1">
+    </div>
 
     <script src="script.js"></script>
 </body>
